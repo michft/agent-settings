@@ -1,0 +1,8 @@
+{
+  "cleanupPeroidDays": 365,
+  "env": {
+    "BASH_MAX_OUTPUT_SIZE": 150000,
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "75",
+    "ENABLE_TOOL_SEARCH": "true"
+  }
+}
